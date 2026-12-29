@@ -1,0 +1,4 @@
+ALTER POLICY "Public can view portfolio content" ON storage.objects TO authenticated USING (bucket_id = 'portfolio-content' AND (select public.has_role((select auth.uid()), 'admin'::public.app_role)));
+ALTER POLICY "Authenticated can upload portfolio content" ON storage.objects TO authenticated WITH CHECK (bucket_id = 'portfolio-content' AND (select public.has_role((select auth.uid()), 'admin'::public.app_role)));
+ALTER POLICY "Authenticated can update portfolio content" ON storage.objects TO authenticated USING (bucket_id = 'portfolio-content' AND (select public.has_role((select auth.uid()), 'admin'::public.app_role))) WITH CHECK (bucket_id = 'portfolio-content' AND (select public.has_role((select auth.uid()), 'admin'::public.app_role)));
+ALTER POLICY "Authenticated can delete portfolio content" ON storage.objects TO authenticated USING (bucket_id = 'portfolio-content' AND (select public.has_role((select auth.uid()), 'admin'::public.app_role)));
