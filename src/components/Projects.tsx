@@ -58,8 +58,8 @@ const featuredProjects = [
   {
     title: "NexRaiz – Identité Visuelle",
     category: "branding" as Category,
-    context: "NexRaiz, une startup tech, avait besoin d'une identité visuelle moderne et percutante.",
-    objective: "Créer un branding complet reflétant l'innovation et la technologie.",
+    context: "NexRaiz, entreprise abidjanaise de capital humain, était en pleine installation, sans identité visuelle.",
+    objective: "Construire une identité cohérente pour le capital humain.",
     solution: "Logo, charte graphique, déclinaisons et supports de communication.",
     role: "Brand Designer",
     tools: ["Photoshop", "Illustrator", "Canva"],

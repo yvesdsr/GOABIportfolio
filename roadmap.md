@@ -1,5 +1,8 @@
-# Travaux sélectionnés
+# Portfolio Brand & Communication
 
-- [x] Activer le refus des nouveaux mots de passe connus comme compromis.
-- [x] Limiter les opérations sur les fichiers et leur liste aux administrateurs, sans casser les liens publics.
-- [x] Vérifier les règles d’accès et mettre à jour les deux problèmes sélectionnés dans le suivi de sécurité.
+- [ ] Étape 1 : accueil, navigation, filtres et page NexRaiz avec documents.
+- [ ] Étape 1 : retirer l’administration et les identifiants, mettre à jour CV et partage.
+- [ ] Étape 1 : vérifier sur mobile et ordinateur, visionneuse et téléchargement.
+- [x] Période NexRaiz confirmée : février à juillet 2026.
+- [ ] Étape 2 : Orange / Cortex et ONG AEJF — attend l’accord sur l’étape 1.
+- [ ] Étape 3 : autres pages et galeries — attend l’accord sur l’étape 2.

@@ -1,9 +1,6 @@
-import { Github, Linkedin, Mail, Lock } from "lucide-react";
-import { useNavigate } from "react-router-dom";
-import { Button } from "@/components/ui/button";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 const Footer = () => {
-  const navigate = useNavigate();
 
   return (
     <footer className="bg-foreground text-background py-16 relative">
@@ -58,15 +55,7 @@ const Footer = () => {
           <p className="text-background/50 text-sm">
             &copy; 2026 Yves Désiré GOABI. Tous droits réservés.
           </p>
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => navigate('/admin/login')}
-            className="text-background/40 hover:text-background hover:bg-background/10"
-          >
-            <Lock size={14} className="mr-1" />
-            Admin
-          </Button>
+
         </div>
       </div>
     </footer>
